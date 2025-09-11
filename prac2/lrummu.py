@@ -7,7 +7,7 @@ class LruMMU(MMU):
         self.totalWrites = 0
         # Set amount of frames (buffer space)
         self.totalFrames = frames
-        # Data structure for storing page number and the time increment it was last used
+        # Data structure for storing page number and the time increment it was last used and dirty bit
         self.buffer = {}
         # Store the current time step
         self.timeStep = 0
