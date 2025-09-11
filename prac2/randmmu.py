@@ -74,7 +74,7 @@ class RandMMU(MMU):
                 if  randomPageDB == 1:
                     self.totalWrites += 1
 
-                # Delete the corresponding page which is LRU
+                # Delete the corresponding random page 
                 del self.buffer[randomPageN]
                 self.pageReplaced = randomPageN
                 # Add the new page to the buffer
@@ -150,7 +150,7 @@ class RandMMU(MMU):
                 if  randomPageDB == 1:
                     self.totalWrites += 1
 
-                # Delete the corresponding page which is LRU
+                # Delete the corresponding random page
                 del self.buffer[randomPageN]
                 self.pageReplaced = randomPageN
                 # Add the new page to the buffer. Set dirty bit to true because we are writing to a page in the buffer
